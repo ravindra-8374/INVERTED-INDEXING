@@ -1,0 +1,4 @@
+#6,good,2,f1.txt,1,f2.txt,1,#
+#7,Hii,1,f1.txt,2,7,hii,1,f1.txt,1,#
+#12,morning,2,f1.txt,1,f2.txt,1,#
+#26,123que,1,f1.txt,1,26,#1fdfd,1,f2.txt,1,26,&sdw4rffed,1,f2.txt,1,#
